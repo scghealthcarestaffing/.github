@@ -24,7 +24,7 @@ We combine specialist recruiters with practical tools: calculators, templates an
 | [**healthcare-practice-startup-toolkit**](https://github.com/scghealthcarestaffing/healthcare-practice-startup-toolkit) | Practice startup checklist, employee onboarding and compliance checklist, scored operational assessment. | New and growing practices, operations managers |
 | [**healthcare-workforce-credentialing-templates**](https://github.com/scghealthcarestaffing/healthcare-workforce-credentialing-templates) | Workforce planning template, provider credentialing tracker, revenue cycle and denial prevention checklist. | Practice administrators, HR, billing and credentialing teams |
 
-All resources are free to use and share under open licenses. See each repository for details.
+All resources are free to use and share under open licenses. See each repository for details, or browse them on our [Free Resources page](https://scghealthcarestaffing.com/free-resources?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=resources).
 
 ## What we do
 
@@ -47,5 +47,7 @@ All resources are free to use and share under open licenses. See each repository
 - [Direct hire vs. contract staffing](https://scghealthcarestaffing.com/direct-hire-vs-contract-staffing?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=learn)
 - [Cost of unfilled ABA positions](https://scghealthcarestaffing.com/cost-of-unfilled-aba-positions?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=learn)
 - [Articles for healthcare employers and clinicians](https://scghealthcarestaffing.com/blog?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=learn)
+
+<sub>Published December 21, 2026 · Last reviewed December 21, 2026 · Resources are reviewed monthly and provided for educational purposes only.</sub>
 
 <sub>SCG Healthcare Staffing Solutions is a trade name of S.C. Group LLC. The SCG name and logo are trademarks of S.C. Group LLC and are not covered by the open licenses on our resources.</sub>
